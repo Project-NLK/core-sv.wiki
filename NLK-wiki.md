@@ -1,1 +1,1 @@
-wiki
+- [Problems](https://github.com/Project-NLK/core-sv/wiki/Problems)
