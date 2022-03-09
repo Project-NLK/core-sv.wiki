@@ -1,6 +1,6 @@
 # CTCI
 
-- [ ] The Interview Process
+- [x] The Interview Process
 - [ ] Behind the Scenes
 - [ ] Special Situations
 - [ ] Before the Interview
