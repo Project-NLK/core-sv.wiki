@@ -2,6 +2,6 @@
 
 - [x] The Interview Process
 - [x] Behind the Scenes
-- [ ] Special Situations
+- [x] Special Situations
 - [ ] Before the Interview
 - [ ] Behavioral Preparation
